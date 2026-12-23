@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Proposta · Head de Marketing · Spitz Pomer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#063D37;
+    --verde-esc:#03211E;
+    --verde-med:#155246;
+    --verde-wash:#E6EFEC;
+    --laranja:#EF7D00;
+    --laranja-esc:#C96500;
+    --laranja-wash:#FDEBD6;
+    --creme:#FDF9F5;
+    --creme-2:#F6EFE6;
+    --texto:#1F2E2B;
+    --cinza:#5E706B;
+    --linha:#E6DED3;
+    --branco:#FFFFFF;
+    --raio:18px;
+    --sombra:0 1px 2px rgba(3,33,30,.06), 0 8px 24px rgba(3,33,30,.06);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--creme);color:var(--texto);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Baloo 2',system-ui,sans-serif;line-height:1.1;color:var(--verde)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  @media (max-width:600px){.wrap{padding:0 16px}}
+
+  /* ---------- Topo ---------- */
+  .topo{background:var(--verde);color:var(--creme);position:relative;overflow:hidden}
+  .topo::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(239,125,0,.22),transparent 65%);pointer-events:none}
+  .barra{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+  .logos{display:flex;align-items:center;gap:18px}
+  .logo-spitz{background:var(--creme);border-radius:14px;padding:8px 14px;display:flex}
+  .logo-spitz img{height:44px;width:auto;display:block}
+  .x{font-family:'Baloo 2';font-size:22px;color:var(--laranja);font-weight:700}
+  .logo-cardo{height:26px;width:auto;display:block}
+  .data{font-size:13px;color:rgba(253,249,245,.7);text-align:right}
+  .hero{padding:56px 0 72px;position:relative;z-index:1}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--laranja);margin-bottom:16px}
+  .hero h1{color:var(--creme);font-size:clamp(38px,6vw,64px);font-weight:800;max-width:780px}
+  .hero h1 span{color:var(--laranja)}
+  .hero p.lead{font-size:clamp(17px,2vw,20px);color:rgba(253,249,245,.85);max-width:680px;margin-top:20px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+  .chip{display:flex;align-items:center;gap:8px;background:rgba(253,249,245,.08);border:1px solid rgba(253,249,245,.16);color:var(--creme);padding:9px 14px;border-radius:999px;font-size:14px;font-weight:500}
+  .chip b{color:var(--laranja);font-weight:700}
+  @media (max-width:600px){.barra{flex-wrap:wrap}.data{text-align:left}.logo-spitz img{height:36px}.logo-cardo{height:20px}.hero{padding:36px 0 56px}}
+
+  /* ---------- Seções ---------- */
+  section{padding:72px 0}
+  @media (max-width:600px){section{padding:52px 0}}
+  .sec-head{max-width:720px;margin-bottom:36px}
+  .sec-num{font-family:'Baloo 2';font-weight:700;color:var(--laranja);font-size:15px;letter-spacing:.04em}
+  .sec-head h2{font-size:clamp(30px,4vw,42px);font-weight:800;margin-top:4px}
+  .sec-head p{color:var(--cinza);margin-top:12px;font-size:17px}
+  .alt{background:var(--branco);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+
+  /* Estrutura (organograma) */
+  .org{display:flex;flex-direction:column;align-items:center;gap:0}
+  .no{background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);padding:18px 22px;text-align:center;box-shadow:var(--sombra);width:100%}
+  .no small{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza);margin-bottom:4px}
+  .no strong{font-family:'Baloo 2';font-size:22px;color:var(--verde);line-height:1.15;display:block}
+  .no p{font-size:14px;color:var(--cinza);margin-top:6px}
+  .no.direcao{max-width:360px}
+  .no.head{max-width:520px;background:var(--verde);border-color:var(--verde);color:var(--creme)}
+  .no.head small{color:var(--laranja)}
+  .no.head strong{color:var(--creme);font-size:26px}
+  .no.head p{color:rgba(253,249,245,.82)}
+  .liga{width:2px;height:28px;background:var(--laranja)}
+  .liga.m{display:none}
+  .ramos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;width:100%;position:relative;padding-top:28px}
+  .ramos::before{content:"";position:absolute;top:0;left:16.66%;right:16.66%;height:2px;background:var(--laranja)}
+  .ramos .no{position:relative}
+  .ramos .no::before{content:"";position:absolute;top:-28px;left:50%;width:2px;height:28px;background:var(--laranja)}
+  .ramos .no strong{font-size:19px}
+  .tag{display:inline-block;margin-top:10px;font-size:12px;font-weight:600;background:var(--verde-wash);color:var(--verde);padding:3px 10px;border-radius:999px}
+  @media (max-width:760px){
+    .ramos{grid-template-columns:1fr;padding-top:0;gap:12px}
+    .ramos::before,.ramos .no::before{display:none}
+    .liga.m{display:block}
+  }
+  .nota-org{margin-top:28px;text-align:center;color:var(--cinza);font-size:15px;max-width:640px;margin-left:auto;margin-right:auto}
+  .nota-org b{color:var(--verde)}
+
+  /* Escopo */
+  .grid-4{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media (max-width:760px){.grid-4{grid-template-columns:1fr}}
+  .card{background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);padding:26px;box-shadow:var(--sombra)}
+  .alt .card{background:var(--creme)}
+  .card .ico{width:44px;height:44px;border-radius:12px;background:var(--laranja-wash);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .card .ico svg{width:22px;height:22px;stroke:var(--laranja-esc);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-size:23px;font-weight:700}
+  .card ul{list-style:none;margin-top:12px;display:grid;gap:8px}
+  .card li{position:relative;padding-left:22px;font-size:15px}
+  .card li::before{content:"";position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--laranja)}
+  .frentes{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media (max-width:760px){.frentes{grid-template-columns:1fr}}
+  .frente{border-radius:var(--raio);padding:22px 24px;border:1px dashed var(--linha)}
+  .frente h4{font-family:'Baloo 2';font-size:19px;color:var(--verde);margin-bottom:8px}
+  .frente p{font-size:15px;color:var(--cinza)}
+  .fora{margin-top:22px;background:var(--creme-2);border-radius:var(--raio);padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+  .fora .ico2{width:36px;height:36px;border-radius:50%;background:var(--branco);display:flex;align-items:center;justify-content:center;border:1px solid var(--linha)}
+  .fora .ico2 svg{width:18px;height:18px;stroke:var(--cinza);fill:none;stroke-width:2;stroke-linecap:round}
+  .fora h4{font-family:'Baloo 2';font-size:18px;color:var(--verde)}
+  .fora p{font-size:15px;color:var(--cinza);margin-top:4px}
+
+  /* Faixa de foto */
+  .foto{height:300px;background:url('img/tubing.jpg') center 35%/cover no-repeat;position:relative}
+  .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,33,30,.82) 0%,rgba(3,33,30,.35) 55%,rgba(3,33,30,0) 100%)}
+  .foto .wrap{position:relative;z-index:1;height:100%;display:flex;align-items:center}
+  .foto blockquote{font-family:'Baloo 2';font-size:clamp(26px,3.6vw,38px);font-weight:700;color:var(--creme);max-width:560px;line-height:1.15}
+  .foto blockquote span{color:var(--laranja)}
+  @media (max-width:600px){.foto{height:240px}}
+
+  /* Dinâmica */
+  .dina{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:start}
+  @media (max-width:860px){.dina{grid-template-columns:1fr}}
+  .destaque{background:var(--verde);color:var(--creme);border-radius:var(--raio);padding:30px}
+  .destaque .grande{font-family:'Baloo 2';font-size:56px;font-weight:800;color:var(--laranja);line-height:1}
+  .destaque h3{color:var(--creme);font-size:26px;margin-top:6px}
+  .destaque p{color:rgba(253,249,245,.85);margin-top:10px;font-size:16px}
+  .destaque ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+  .destaque li{display:flex;gap:10px;font-size:15px;color:rgba(253,249,245,.9)}
+  .destaque li svg{flex:none;width:18px;height:18px;margin-top:3px;stroke:var(--laranja);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+  .mes{background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);padding:24px;box-shadow:var(--sombra)}
+  .mes h4{font-family:'Baloo 2';font-size:20px;color:var(--verde)}
+  .mes .sub{font-size:14px;color:var(--cinza);margin-bottom:16px}
+  .semanas{display:grid;gap:10px}
+  .sem{display:grid;grid-template-columns:92px 1fr;align-items:center;gap:14px;padding:14px 16px;border-radius:14px}
+  .sem .s{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza)}
+  .sem .t{font-weight:600;display:flex;align-items:center;gap:10px}
+  .sem .t svg{width:20px;height:20px;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .sem .t small{display:block;font-weight:400;font-size:13px;color:var(--cinza)}
+  .sem.pres{background:var(--laranja-wash)}
+  .sem.pres .t svg{stroke:var(--laranja-esc)}
+  .sem.onl{background:var(--verde-wash)}
+  .sem.onl .t svg{stroke:var(--verde)}
+  .legenda{font-size:13px;color:var(--cinza);margin-top:14px}
+
+  /* Plano 90 dias */
+  .linha-tempo{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+  @media (max-width:860px){.linha-tempo{grid-template-columns:1fr}}
+  .etapa{background:var(--creme);border:1px solid var(--linha);border-radius:var(--raio);padding:26px;position:relative}
+  .etapa .mesn{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--branco);background:var(--verde);padding:5px 12px;border-radius:999px}
+  .etapa:nth-child(2) .mesn{background:var(--verde-med)}
+  .etapa:nth-child(3) .mesn{background:var(--laranja-esc)}
+  .etapa h3{font-size:24px;margin-top:14px}
+  .etapa .ctx{font-size:13px;color:var(--cinza);margin-top:2px}
+  .etapa ul{list-style:none;margin-top:14px;display:grid;gap:8px}
+  .etapa li{font-size:15px;padding-left:20px;position:relative}
+  .etapa li::before{content:"→";position:absolute;left:0;color:var(--laranja);font-weight:700}
+  .avaliacao{margin-top:22px;border-radius:var(--raio);padding:24px 26px;background:var(--laranja-wash);display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+  .avaliacao .ico{width:44px;height:44px;border-radius:12px;background:var(--laranja);display:flex;align-items:center;justify-content:center}
+  .avaliacao .ico svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .avaliacao h4{font-family:'Baloo 2';font-size:21px;color:var(--verde)}
+  .avaliacao p{font-size:15px;margin-top:4px}
+
+  /* Investimento */
+  .invest{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:stretch}
+  @media (max-width:860px){.invest{grid-template-columns:1fr}}
+  .preco{background:var(--verde);color:var(--creme);border-radius:22px;padding:34px;position:relative;overflow:hidden}
+  .preco::after{content:"";position:absolute;right:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(239,125,0,.28),transparent 65%)}
+  .preco .rot{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--laranja)}
+  .ref{margin-top:18px;font-size:15px;color:rgba(253,249,245,.7)}
+  .ref s{font-size:20px;font-weight:600;color:rgba(253,249,245,.6);text-decoration-thickness:2px;text-decoration-color:var(--laranja)}
+  .valor{font-family:'Baloo 2';font-weight:800;font-size:clamp(52px,7vw,72px);line-height:1;margin-top:10px;color:var(--creme)}
+  .valor small{font-family:'Inter';font-size:18px;font-weight:500;color:rgba(253,249,245,.75)}
+  .cond{margin-top:8px;font-size:16px;color:rgba(253,249,245,.9)}
+  .selo{display:inline-block;margin-top:20px;background:var(--laranja);color:#fff;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;position:relative;z-index:1}
+  .detalhes{background:var(--branco);border:1px solid var(--linha);border-radius:22px;padding:30px;box-shadow:var(--sombra)}
+  .detalhes h3{font-size:22px}
+  .det-lista{list-style:none;margin-top:16px;display:grid;gap:0}
+  .det-lista li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--linha);font-size:15px}
+  .det-lista li:last-child{border-bottom:0}
+  .det-lista li span:first-child{color:var(--cinza)}
+  .det-lista li span:last-child{font-weight:600;text-align:right}
+  .obs{font-size:13px;color:var(--cinza);margin-top:14px}
+
+  /* Próximos passos */
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:p}
+  @media (max-width:760px){.passos{grid-template-columns:1fr}}
+  .passo{padding:24px;border-radius:var(--raio);background:var(--branco);border:1px solid var(--linha);counter-increment:p}
+  .alt .passo{background:var(--creme)}
+  .passo::before{content:counter(p);display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--laranja);color:#fff;font-family:'Baloo 2';font-weight:800;font-size:18px;margin-bottom:12px}
+  .passo h4{font-family:'Baloo 2';font-size:20px;color:var(--verde)}
+  .passo p{font-size:15px;color:var(--cinza);margin-top:4px}
+
+  /* Rodapé */
+  footer{background:var(--verde-esc);color:rgba(253,249,245,.75);padding:40px 0;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  footer img{height:22px;width:auto;display:block}
+  footer b{color:var(--creme)}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <div class="barra">
+      <div class="logos">
+        <div class="logo-spitz"><img src="img/logo-spitz.png" alt="Spitz Pomer"></div>
+        <span class="x" aria-hidden="true">×</span>
+        <img class="logo-cardo" src="img/logo-cardo-branco.png" alt="Cardô Marketing">
+      </div>
+      <div class="data">Proposta comercial<br>Dezembro de 2026</div>
+    </div>
+    <div class="hero">
+      <span class="eyebrow">Proposta · Head de Marketing</span>
+      <h1>Uma liderança de marketing <span>para o Spitz Pomer</span></h1>
+      <p class="lead">Prestação de serviço de <b>Head de Marketing</b>: papel estratégico e de coordenação de todas as demandas de marketing — digitais e offline — e dos colaboradores e prestadores de serviço envolvidos.</p>
+      <div class="chips">
+        <span class="chip"><b>3 meses</b> de teste · jan a mar/2027</span>
+        <span class="chip"><b>1 dia útil</b> por semana dedicado</span>
+        <span class="chip"><b>2 encontros</b> presenciais por mês</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- 01 Estrutura -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">01 · Como fica a estrutura</div>
+      <h2>Quem executa, executa. Quem coordena, garante que nada passe.</h2>
+      <p>O Spitz cresceu, e o marketing hoje envolve muitas frentes, pessoas e fornecedores ao mesmo tempo. A proposta é colocar uma camada de liderança entre a direção e a execução: alguém que pensa a estratégia, define prioridades e prazos, e acompanha cada entrega até o fim.</p>
+    </div>
+
+    <div class="org">
+      <div class="no direcao">
+        <small>Direção</small>
+        <strong>Spitz Pomer</strong>
+        <p>Define objetivos do negócio e aprova as grandes decisões</p>
+      </div>
+      <div class="liga"></div>
+      <div class="no head">
+        <small>Cardô Marketing</small>
+        <strong>Head de Marketing</strong>
+        <p>Estratégia, planejamento, prioridades, prazos, briefings, revisão e aprovação das entregas</p>
+      </div>
+      <div class="liga m"></div>
+      <div class="ramos">
+        <div class="no">
+          <small>Time interno</small>
+          <strong>Colaborador de marketing</strong>
+          <p>Execução do dia a dia: conteúdo, redes, materiais e rotinas</p>
+          <span class="tag">coordenado pelo Head</span>
+        </div>
+        <div class="no">
+          <small>Fornecedores</small>
+          <strong>Prestadores de serviço</strong>
+          <p>Site, foto e vídeo, gráfica, eventos, parceiros e demais fornecedores</p>
+          <span class="tag">coordenados pelo Head</span>
+        </div>
+        <div class="no">
+          <small>Cardô · contrato vigente</small>
+          <strong>Tráfego pago</strong>
+          <p>Meta Ads e Google Ads, dashboard e relatório mensal</p>
+          <span class="tag">integrado à estratégia</span>
+        </div>
+      </div>
+    </div>
+    <p class="nota-org">O colaborador atual segue no time, com foco em <b>execução</b>. O Head assume o <b>pensamento estratégico</b> e a <b>coordenação</b> — e passa a ser o responsável por garantir prazos, qualidade e coerência entre todas as frentes.</p>
+  </div>
+</section>
+
+<!-- 02 Escopo -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">02 · O papel</div>
+      <h2>O que o Head de Marketing faz</h2>
+      <p>Um papel de estratégia e coordenação, cobrindo o marketing do Spitz por inteiro — do anúncio ao que acontece dentro do parque.</p>
+    </div>
+
+    <div class="grid-4">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+        <h3>Estratégia</h3>
+        <ul>
+          <li>Planejamento de marketing por trimestre, com metas e indicadores</li>
+          <li>Calendário de campanhas: férias, feriados, datas e eventos de Pomerode</li>
+          <li>Posicionamento, ofertas e mensagens por público</li>
+          <li>Leitura de resultados para decidir onde investir energia</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div>
+        <h3>Coordenação das demandas</h3>
+        <ul>
+          <li>Central única de demandas: pedido, briefing, prazo e responsável</li>
+          <li>Priorização semanal do que importa para o negócio</li>
+          <li>Revisão e aprovação antes de qualquer coisa ir para a rua</li>
+          <li>Acompanhamento até a entrega — nada fica para a última hora</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 0 1 6 5"/></svg></div>
+        <h3>Gestão de pessoas e prestadores</h3>
+        <ul>
+          <li>Rituais semanais com o colaborador de marketing</li>
+          <li>Alinhamento e cobrança de fornecedores (site, vídeo, gráfica, eventos)</li>
+          <li>Briefings claros e feedback estruturado sobre as entregas</li>
+          <li>Integração entre marketing, atendimento e operação do parque</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+        <h3>Acompanhamento e prestação de contas</h3>
+        <ul>
+          <li>Painel de demandas visível para a direção</li>
+          <li>Resumo mensal: o que foi entregue, resultados e próximos passos</li>
+          <li>Ponto de contato único para tudo que é marketing</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="frentes">
+      <div class="frente">
+        <h4>Digital</h4>
+        <p>Redes sociais e conteúdo, site e loja de ingressos, campanhas, WhatsApp e relacionamento, influenciadores e parcerias online.</p>
+      </div>
+      <div class="frente">
+        <h4>Offline</h4>
+        <p>Ações e comunicação dentro do parque, materiais impressos e sinalização, eventos e datas especiais, parcerias locais (hotéis, agências, escolas e empresas).</p>
+      </div>
+    </div>
+
+    <div class="fora">
+      <div class="ico2"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg></div>
+      <div>
+        <h4>O que não está incluído</h4>
+        <p>A execução operacional (criação de artes e vídeos, publicação de posts, programação do site) segue com o time e os prestadores atuais. Custos de produção, fornecedores e verba de mídia são do Spitz. A gestão de tráfego pago continua no contrato vigente, sem alteração.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="foto" role="img" aria-label="Pai e filho no tubing do Spitz Pomer">
+  <div class="wrap">
+    <blockquote>Menos coisa passando batido. <span>Mais marketing pensado com antecedência.</span></blockquote>
+  </div>
+</div>
+
+<!-- 03 Dinâmica -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">03 · Dinâmica de trabalho</div>
+      <h2>Um dia inteiro por semana, dedicado ao Spitz</h2>
+      <p>Além do acompanhamento contínuo das demandas, reservamos um dia útil por semana exclusivamente para reuniões e alinhamentos mais profundos.</p>
+    </div>
+
+    <div class="dina">
+      <div class="destaque">
+        <div class="grande">1 dia</div>
+        <h3>útil por semana, inteiro</h3>
+        <p>Para planejamento, reuniões com a direção, rituais com o time e alinhamento com prestadores — sempre com agenda combinada previamente.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>2 desses dias por mês presenciais, no parque em Pomerode</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>2 desses dias por mês online, por vídeo ou ligação</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>No restante da semana, acompanhamento das demandas pelos canais combinados</li>
+        </ul>
+      </div>
+
+      <div class="mes">
+        <h4>Exemplo de um mês</h4>
+        <p class="sub">A ordem dos encontros é combinada mês a mês, conforme o calendário do parque.</p>
+        <div class="semanas">
+          <div class="sem pres">
+            <span class="s">Semana 1</span>
+            <span class="t"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Presencial em Pomerode<small>Planejamento do mês com a direção e o time</small></span></span>
+          </div>
+          <div class="sem onl">
+            <span class="s">Semana 2</span>
+            <span class="t"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg><span>Online ou ligação<small>Acompanhamento de entregas e ajustes</small></span></span>
+          </div>
+          <div class="sem pres">
+            <span class="s">Semana 3</span>
+            <span class="t"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Presencial em Pomerode<small>Prestadores, operação e ações no parque</small></span></span>
+          </div>
+          <div class="sem onl">
+            <span class="s">Semana 4</span>
+            <span class="t"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg><span>Online ou ligação<small>Fechamento do mês e preparação do seguinte</small></span></span>
+          </div>
+        </div>
+        <p class="legenda">Deslocamento Brusque–Pomerode por conta da Cardô.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 Plano de teste -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">04 · Período de teste</div>
+      <h2>Três meses para provar o modelo</h2>
+      <p>Janeiro, fevereiro e março de 2027, em caráter de teste. Começamos justamente na alta temporada de férias, quando organização e velocidade fazem mais diferença.</p>
+    </div>
+
+    <div class="linha-tempo">
+      <div class="etapa">
+        <span class="mesn">Janeiro</span>
+        <h3>Diagnóstico e organização</h3>
+        <p class="ctx">Férias de verão · alta temporada</p>
+        <ul>
+          <li>Mapear demandas, pessoas, prestadores e fluxos atuais</li>
+          <li>Montar a central de demandas e o fluxo pedido → entrega</li>
+          <li>Calendário de marketing do 1º semestre</li>
+        </ul>
+      </div>
+      <div class="etapa">
+        <span class="mesn">Fevereiro</span>
+        <h3>Rotina rodando</h3>
+        <p class="ctx">Carnaval · fim das férias</p>
+        <ul>
+          <li>Rituais semanais e painel de demandas em funcionamento</li>
+          <li>Prestadores trabalhando com briefing e prazo definidos</li>
+          <li>Páscoa e Osterfest planejadas com antecedência</li>
+        </ul>
+      </div>
+      <div class="etapa">
+        <span class="mesn">Março</span>
+        <h3>Consolidação e avaliação</h3>
+        <p class="ctx">Preparação do 2º trimestre</p>
+        <ul>
+          <li>Ajustes no que não funcionou bem</li>
+          <li>Balanço do trimestre: entregas, prazos e resultados</li>
+          <li>Reunião de avaliação da parceria</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="avaliacao">
+      <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></div>
+      <div>
+        <h4>Ao fim de março, reavaliamos juntos</h4>
+        <p>Olhamos o que funcionou, o que precisa mudar e definimos o formato e os termos da parceria daqui pra frente. Os critérios de avaliação (prazos cumpridos, entregas planejadas, campanhas com antecedência e percepção da direção) são combinados no início do projeto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 Investimento -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">05 · Investimento</div>
+      <h2>Condição especial para o período de teste</h2>
+    </div>
+
+    <div class="invest">
+      <div class="preco">
+        <span class="rot">Head de Marketing · mensal</span>
+        <div class="ref">Valor de referência: <s>R$ 8.500/mês</s></div>
+        <div class="valor">R$ 6.500<small>/mês</small></div>
+        <div class="cond">Durante o teste de janeiro a março de 2027</div>
+        <span class="selo">Economia de R$ 6.000 no período</span>
+      </div>
+      <div class="detalhes">
+        <h3>Condições</h3>
+        <ul class="det-lista">
+          <li><span>Período</span><span>Jan, fev e mar de 2027</span></li>
+          <li><span>Parcelas</span><span>3 × R$ 6.500</span></li>
+          <li><span>Investimento no teste</span><span>R$ 19.500</span></li>
+          <li><span>Dedicação</span><span>1 dia útil por semana + acompanhamento</span></li>
+          <li><span>Encontros presenciais</span><span>2 por mês, em Pomerode</span></li>
+          <li><span>Deslocamento</span><span>Incluso</span></li>
+        </ul>
+        <p class="obs">Valor referente apenas ao serviço de Head de Marketing. O contrato de gestão de tráfego pago segue vigente nas condições atuais. Após o período de teste, formato e valores são reavaliados em conjunto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 Próximos passos -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">06 · Próximos passos</div>
+      <h2>Para começar em janeiro</h2>
+    </div>
+    <div class="passos">
+      <div class="passo">
+        <h4>Aprovação</h4>
+        <p>Validação desta proposta e de eventuais ajustes de escopo.</p>
+      </div>
+      <div class="passo">
+        <h4>Formalização</h4>
+        <p>Aditivo contratual para o período de teste de três meses.</p>
+      </div>
+      <div class="passo">
+        <h4>Kickoff</h4>
+        <p>Primeira semana de janeiro, presencial: alinhamento com a direção e apresentação ao time e aos prestadores.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo-cardo-branco.png" alt="Cardô Marketing">
+    <div>Proposta elaborada por <b>Cardô Marketing</b> para <b>Spitz Pomer</b> · Brusque/SC · Dezembro de 2026</div>
+  </div>
+</footer>
+
+</body>
+</html>
